@@ -19,16 +19,16 @@ body.colorPageOne {
     
 }
 @keyframes colorShift {
-  0%   { background-color: #ff7e5f; }
-  50%  { background-color: #feb47b; }
-  100% { background-color: #86a8e7; }
+  0%   { background-color: ##da0d59; }
+  50%  { background-color: ##9002ff; }
+  100% { background-color: #6f9799; }
 }
 
 body.colorPageTwo {
-    background-color: #ee82ee80;
+    background-color: #f5e8da;
 }
 body.colorPageThree {
-    background-color: #ff000080;
+    background-color: ##9ec1a3;
 }
 
 /**** animation *****/
